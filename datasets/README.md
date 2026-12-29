@@ -1,0 +1,6 @@
+# Dataset attribution
+AI4I 2020 Predictive Maintenance Dataset (2020), UCI Machine Learning Repository, DOI https://doi.org/10.24432/C5HS5C. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Source: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset . Synthetic industrial operating points, not live CNC measurements and not a future-time prediction dataset. Download with `python scripts/download_data.py` or place original `ai4i2020.csv` here. Original IDs and targets never enter preprocessing.
+
+C-MAPSS is separate aircraft turbofan run-to-failure data. Obtain FD001 from NASA's Prognostics Center of Excellence data repository: https://www.nasa.gov/content/prognostics-center-of-excellence-data-set-repository . Place `train_FD001.txt`, `test_FD001.txt`, `RUL_FD001.txt` here and run `python -m ml.rul.train`. Preserve NASA attribution and review the distribution's terms; it is not covered by this repository's code license. No C-MAPSS data are bundled or replaced with invented RUL values.
+
+Official NASA archive successfully downloaded during development: https://data.nasa.gov/docs/legacy/CMAPSSData.zip . Reproduce with `python scripts/download_cmapss.py`; file hashes are recorded in models/rul_evaluation.json. Portal license is not specified; do not assume the MIT code license applies.

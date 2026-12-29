@@ -1,0 +1,676 @@
+{
+  "version": "cmapss-fd001-963b5e22",
+  "equipment": "C-MAPSS FD001 turbofan engines",
+  "target_cap": 125,
+  "validation_mae": 10.772919360326156,
+  "test_mae": 13.641401962784464,
+  "test_rmse": 18.182606201525658,
+  "test_r2": 0.8085511678011128,
+  "engine_count": 100,
+  "curve": [
+    {
+      "unit": 1,
+      "actual": 112.0,
+      "predicted": 123.9430017198659
+    },
+    {
+      "unit": 2,
+      "actual": 98.0,
+      "predicted": 121.98886367127625
+    },
+    {
+      "unit": 3,
+      "actual": 69.0,
+      "predicted": 57.58721348313997
+    },
+    {
+      "unit": 4,
+      "actual": 82.0,
+      "predicted": 73.51893705381381
+    },
+    {
+      "unit": 5,
+      "actual": 91.0,
+      "predicted": 94.33060068484887
+    },
+    {
+      "unit": 6,
+      "actual": 93.0,
+      "predicted": 84.43653940527206
+    },
+    {
+      "unit": 7,
+      "actual": 91.0,
+      "predicted": 102.55000737431553
+    },
+    {
+      "unit": 8,
+      "actual": 95.0,
+      "predicted": 71.58750780689022
+    },
+    {
+      "unit": 9,
+      "actual": 111.0,
+      "predicted": 118.21678079905112
+    },
+    {
+      "unit": 10,
+      "actual": 96.0,
+      "predicted": 101.32080872497812
+    },
+    {
+      "unit": 11,
+      "actual": 97.0,
+      "predicted": 84.43990644512006
+    },
+    {
+      "unit": 12,
+      "actual": 124.0,
+      "predicted": 92.49190577538502
+    },
+    {
+      "unit": 13,
+      "actual": 95.0,
+      "predicted": 91.47519540993079
+    },
+    {
+      "unit": 14,
+      "actual": 107.0,
+      "predicted": 119.04490450124632
+    },
+    {
+      "unit": 15,
+      "actual": 83.0,
+      "predicted": 120.64728801137083
+    },
+    {
+      "unit": 16,
+      "actual": 84.0,
+      "predicted": 97.74127485992251
+    },
+    {
+      "unit": 17,
+      "actual": 50.0,
+      "predicted": 51.95836135433193
+    },
+    {
+      "unit": 18,
+      "actual": 28.0,
+      "predicted": 55.01619895804802
+    },
+    {
+      "unit": 19,
+      "actual": 87.0,
+      "predicted": 92.7197490318331
+    },
+    {
+      "unit": 20,
+      "actual": 16.0,
+      "predicted": 23.103436746117087
+    },
+    {
+      "unit": 21,
+      "actual": 57.0,
+      "predicted": 64.87786396609924
+    },
+    {
+      "unit": 22,
+      "actual": 111.0,
+      "predicted": 123.13492297367053
+    },
+    {
+      "unit": 23,
+      "actual": 113.0,
+      "predicted": 112.55944293756411
+    },
+    {
+      "unit": 24,
+      "actual": 20.0,
+      "predicted": 20.671687207128393
+    },
+    {
+      "unit": 25,
+      "actual": 145.0,
+      "predicted": 120.08190648662858
+    },
+    {
+      "unit": 26,
+      "actual": 119.0,
+      "predicted": 107.69681821708288
+    },
+    {
+      "unit": 27,
+      "actual": 66.0,
+      "predicted": 93.04906280821434
+    },
+    {
+      "unit": 28,
+      "actual": 97.0,
+      "predicted": 83.96497762945023
+    },
+    {
+      "unit": 29,
+      "actual": 90.0,
+      "predicted": 94.49888241705416
+    },
+    {
+      "unit": 30,
+      "actual": 115.0,
+      "predicted": 74.32001283520442
+    },
+    {
+      "unit": 31,
+      "actual": 8.0,
+      "predicted": 20.753069255964775
+    },
+    {
+      "unit": 32,
+      "actual": 48.0,
+      "predicted": 47.84734500358033
+    },
+    {
+      "unit": 33,
+      "actual": 106.0,
+      "predicted": 112.3554201757488
+    },
+    {
+      "unit": 34,
+      "actual": 7.0,
+      "predicted": 7.206211682566944
+    },
+    {
+      "unit": 35,
+      "actual": 11.0,
+      "predicted": 7.78414283864284
+    },
+    {
+      "unit": 36,
+      "actual": 19.0,
+      "predicted": 23.809070263958027
+    },
+    {
+      "unit": 37,
+      "actual": 21.0,
+      "predicted": 54.881245831846705
+    },
+    {
+      "unit": 38,
+      "actual": 50.0,
+      "predicted": 48.99356835484776
+    },
+    {
+      "unit": 39,
+      "actual": 142.0,
+      "predicted": 123.73426460881453
+    },
+    {
+      "unit": 40,
+      "actual": 28.0,
+      "predicted": 27.208071109718176
+    },
+    {
+      "unit": 41,
+      "actual": 18.0,
+      "predicted": 62.416893255981485
+    },
+    {
+      "unit": 42,
+      "actual": 10.0,
+      "predicted": 19.375458370777267
+    },
+    {
+      "unit": 43,
+      "actual": 59.0,
+      "predicted": 61.27747432460521
+    },
+    {
+      "unit": 44,
+      "actual": 109.0,
+      "predicted": 117.42573664711914
+    },
+    {
+      "unit": 45,
+      "actual": 114.0,
+      "predicted": 69.83150565866458
+    },
+    {
+      "unit": 46,
+      "actual": 47.0,
+      "predicted": 48.368452359877736
+    },
+    {
+      "unit": 47,
+      "actual": 135.0,
+      "predicted": 102.46775744048944
+    },
+    {
+      "unit": 48,
+      "actual": 92.0,
+      "predicted": 112.25572597533889
+    },
+    {
+      "unit": 49,
+      "actual": 21.0,
+      "predicted": 17.340396642028992
+    },
+    {
+      "unit": 50,
+      "actual": 79.0,
+      "predicted": 102.8569929879236
+    },
+    {
+      "unit": 51,
+      "actual": 114.0,
+      "predicted": 83.20769865652228
+    },
+    {
+      "unit": 52,
+      "actual": 29.0,
+      "predicted": 31.61893915996856
+    },
+    {
+      "unit": 53,
+      "actual": 26.0,
+      "predicted": 31.776867022955262
+    },
+    {
+      "unit": 54,
+      "actual": 97.0,
+      "predicted": 118.25254207804007
+    },
+    {
+      "unit": 55,
+      "actual": 137.0,
+      "predicted": 101.68764511823706
+    },
+    {
+      "unit": 56,
+      "actual": 15.0,
+      "predicted": 14.201906449530288
+    },
+    {
+      "unit": 57,
+      "actual": 103.0,
+      "predicted": 75.7351104641546
+    },
+    {
+      "unit": 58,
+      "actual": 37.0,
+      "predicted": 49.63976427204834
+    },
+    {
+      "unit": 59,
+      "actual": 114.0,
+      "predicted": 116.08740823346066
+    },
+    {
+      "unit": 60,
+      "actual": 100.0,
+      "predicted": 80.73708917834328
+    },
+    {
+      "unit": 61,
+      "actual": 21.0,
+      "predicted": 45.89410204707609
+    },
+    {
+      "unit": 62,
+      "actual": 54.0,
+      "predicted": 57.131603648530096
+    },
+    {
+      "unit": 63,
+      "actual": 72.0,
+      "predicted": 54.47052630292396
+    },
+    {
+      "unit": 64,
+      "actual": 28.0,
+      "predicted": 46.23223502399987
+    },
+    {
+      "unit": 65,
+      "actual": 128.0,
+      "predicted": 120.01249987803965
+    },
+    {
+      "unit": 66,
+      "actual": 14.0,
+      "predicted": 16.109646246598256
+    },
+    {
+      "unit": 67,
+      "actual": 77.0,
+      "predicted": 112.96002138910475
+    },
+    {
+      "unit": 68,
+      "actual": 8.0,
+      "predicted": 18.5114703640586
+    },
+    {
+      "unit": 69,
+      "actual": 121.0,
+      "predicted": 117.72170068434338
+    },
+    {
+      "unit": 70,
+      "actual": 94.0,
+      "predicted": 87.8462285552985
+    },
+    {
+      "unit": 71,
+      "actual": 118.0,
+      "predicted": 110.72196178464716
+    },
+    {
+      "unit": 72,
+      "actual": 50.0,
+      "predicted": 68.06356256106378
+    },
+    {
+      "unit": 73,
+      "actual": 131.0,
+      "predicted": 111.1784212378895
+    },
+    {
+      "unit": 74,
+      "actual": 126.0,
+      "predicted": 85.71540119156258
+    },
+    {
+      "unit": 75,
+      "actual": 113.0,
+      "predicted": 108.54672222200696
+    },
+    {
+      "unit": 76,
+      "actual": 10.0,
+      "predicted": 13.35100953575721
+    },
+    {
+      "unit": 77,
+      "actual": 34.0,
+      "predicted": 30.945906980608754
+    },
+    {
+      "unit": 78,
+      "actual": 107.0,
+      "predicted": 117.17455513096303
+    },
+    {
+      "unit": 79,
+      "actual": 63.0,
+      "predicted": 88.37337143460955
+    },
+    {
+      "unit": 80,
+      "actual": 90.0,
+      "predicted": 74.65917617757364
+    },
+    {
+      "unit": 81,
+      "actual": 8.0,
+      "predicted": 7.8740711121718325
+    },
+    {
+      "unit": 82,
+      "actual": 9.0,
+      "predicted": 8.755876480817653
+    },
+    {
+      "unit": 83,
+      "actual": 137.0,
+      "predicted": 107.40893043379624
+    },
+    {
+      "unit": 84,
+      "actual": 58.0,
+      "predicted": 44.18996740869891
+    },
+    {
+      "unit": 85,
+      "actual": 118.0,
+      "predicted": 124.0476461164108
+    },
+    {
+      "unit": 86,
+      "actual": 89.0,
+      "predicted": 76.63243173382456
+    },
+    {
+      "unit": 87,
+      "actual": 116.0,
+      "predicted": 117.24822083562671
+    },
+    {
+      "unit": 88,
+      "actual": 115.0,
+      "predicted": 111.23770463189186
+    },
+    {
+      "unit": 89,
+      "actual": 136.0,
+      "predicted": 90.69158388724662
+    },
+    {
+      "unit": 90,
+      "actual": 28.0,
+      "predicted": 34.12734294953413
+    },
+    {
+      "unit": 91,
+      "actual": 38.0,
+      "predicted": 28.97328660704049
+    },
+    {
+      "unit": 92,
+      "actual": 20.0,
+      "predicted": 21.00962282600441
+    },
+    {
+      "unit": 93,
+      "actual": 85.0,
+      "predicted": 53.070444762209455
+    },
+    {
+      "unit": 94,
+      "actual": 55.0,
+      "predicted": 45.72721086927406
+    },
+    {
+      "unit": 95,
+      "actual": 128.0,
+      "predicted": 108.2406429315552
+    },
+    {
+      "unit": 96,
+      "actual": 137.0,
+      "predicted": 119.38819743386702
+    },
+    {
+      "unit": 97,
+      "actual": 82.0,
+      "predicted": 76.1606840852056
+    },
+    {
+      "unit": 98,
+      "actual": 59.0,
+      "predicted": 85.01278187471058
+    },
+    {
+      "unit": 99,
+      "actual": 117.0,
+      "predicted": 113.8054476256117
+    },
+    {
+      "unit": 100,
+      "actual": 20.0,
+      "predicted": 15.366073385993662
+    }
+  ],
+  "limitations": "Snapshot random-forest baseline, not a sequence model. Training target capped at 125 cycles; official test targets uncapped. Unit-wise validation; official test files are independent of training units.",
+  "degradation": [
+    {
+      "cycle": 1,
+      "actual": 142,
+      "predicted": 124.76089698891242
+    },
+    {
+      "cycle": 2,
+      "actual": 141,
+      "predicted": 124.96777208949565
+    },
+    {
+      "cycle": 3,
+      "actual": 140,
+      "predicted": 124.92774980562652
+    },
+    {
+      "cycle": 4,
+      "actual": 139,
+      "predicted": 124.949214197991
+    },
+    {
+      "cycle": 5,
+      "actual": 138,
+      "predicted": 124.80539027889876
+    },
+    {
+      "cycle": 6,
+      "actual": 137,
+      "predicted": 124.85095214346174
+    },
+    {
+      "cycle": 7,
+      "actual": 136,
+      "predicted": 124.99991898215099
+    },
+    {
+      "cycle": 8,
+      "actual": 135,
+      "predicted": 124.66575634319386
+    },
+    {
+      "cycle": 9,
+      "actual": 134,
+      "predicted": 124.70139662581826
+    },
+    {
+      "cycle": 10,
+      "actual": 133,
+      "predicted": 124.97759574982777
+    },
+    {
+      "cycle": 11,
+      "actual": 132,
+      "predicted": 124.99991898215099
+    },
+    {
+      "cycle": 12,
+      "actual": 131,
+      "predicted": 124.99836054059254
+    },
+    {
+      "cycle": 13,
+      "actual": 130,
+      "predicted": 124.88783269555623
+    },
+    {
+      "cycle": 14,
+      "actual": 129,
+      "predicted": 124.86331777445068
+    },
+    {
+      "cycle": 15,
+      "actual": 128,
+      "predicted": 124.99001840343223
+    },
+    {
+      "cycle": 16,
+      "actual": 127,
+      "predicted": 124.873129799162
+    },
+    {
+      "cycle": 17,
+      "actual": 126,
+      "predicted": 124.763779935501
+    },
+    {
+      "cycle": 18,
+      "actual": 125,
+      "predicted": 124.64104464644089
+    },
+    {
+      "cycle": 19,
+      "actual": 124,
+      "predicted": 124.22549270918095
+    },
+    {
+      "cycle": 20,
+      "actual": 123,
+      "predicted": 124.71109775120107
+    },
+    {
+      "cycle": 21,
+      "actual": 122,
+      "predicted": 124.43044545461409
+    },
+    {
+      "cycle": 22,
+      "actual": 121,
+      "predicted": 124.07707848163516
+    },
+    {
+      "cycle": 23,
+      "actual": 120,
+      "predicted": 124.78144881280667
+    },
+    {
+      "cycle": 24,
+      "actual": 119,
+      "predicted": 124.48437979372088
+    },
+    {
+      "cycle": 25,
+      "actual": 118,
+      "predicted": 124.06493855751172
+    },
+    {
+      "cycle": 26,
+      "actual": 117,
+      "predicted": 123.93124962086853
+    },
+    {
+      "cycle": 27,
+      "actual": 116,
+      "predicted": 123.63545578926377
+    },
+    {
+      "cycle": 28,
+      "actual": 115,
+      "predicted": 124.06231103951396
+    },
+    {
+      "cycle": 29,
+      "actual": 114,
+      "predicted": 124.36805147878765
+    },
+    {
+      "cycle": 30,
+      "actual": 113,
+      "predicted": 124.30685741178233
+    },
+    {
+      "cycle": 31,
+      "actual": 112,
+      "predicted": 123.9430017198659
+    }
+  ],
+  "source": "https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data",
+  "dataset_sha256": {
+    "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  }
+}

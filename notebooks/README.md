@@ -1,0 +1,2 @@
+# Analysis workflow
+The primary reproducible analysis lives in Python modules, not notebook-only code. Run `python scripts/eda.py` for a saved analysis of missing values, duplicates, numeric statistics, class imbalance and failure-mode overlap. Dataset Management visualizes the same original data through the API. Optional exploratory notebooks can be added here without becoming required application dependencies.
