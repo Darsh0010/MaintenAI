@@ -241,7 +241,7 @@ def test_rul_inference_and_history(logged):
 
     if (
         response.status_code == 404
-        and response.json().get("detail") == "FD001 test dataset unavailable"
+                and response.json().get("error", {}).get("message") == "FD001 test dataset unavailable"
     ):
         pytest.skip("FD001 test dataset unavailable")
 
