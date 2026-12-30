@@ -236,7 +236,17 @@ def test_rul_inference_and_history(logged):
     info = logged.get("/api/rul").json()
     if not info["available"]:
         pytest.skip("FD001 model not trained")
-    sample = logged.get("/api/rul/example").json()
+
+    response = logged.get("/api/rul/example")
+
+    if (
+        response.status_code == 404
+        and response.json().get("detail") == "FD001 test dataset unavailable"
+    ):
+        pytest.skip("FD001 test dataset unavailable")
+
+    assert response.status_code == 200, response.text
+    sample = response.json()
     sample.pop("source")
     r = logged.post("/api/rul", json=sample)
     assert r.status_code == 200, r.text
